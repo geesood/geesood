@@ -13,6 +13,8 @@ My interests lie at the intersection of cybersecurity, artificial intelligence a
 ## 🎓 Educational Background
 
 Academic interests and qualifications in cybersecurity and information technology.
+- Master of Cyber Security
+- Bachelor of Science in Information Technology
 
 ## 🎓 Academic and Learning Focus
 
