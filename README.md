@@ -10,6 +10,10 @@
 
 My interests lie at the intersection of cybersecurity, artificial intelligence and human-centric security. I am passionate about developing practical security solutions, conducting meaningful research and contributing to cybersecurity capacity building in developing nations.
 
+## 🎓 Educational Background
+
+Academic interests and qualifications in cybersecurity and information technology.
+
 ## 🎓 Academic and Learning Focus
 
 - Cybersecurity and information technology
@@ -43,6 +47,8 @@ Exploring structured cybersecurity capacity-building frameworks using Design Sci
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
 
+**Additional tools and methods:** Semgrep, VirtualBox, SQL, Support Vector Machines (SVM), K-Nearest Neighbors (KNN).
+
 ## 🚀 Current Focus
 
 - Building AI-assisted security operations projects.
@@ -59,6 +65,19 @@ Exploring structured cybersecurity capacity-building frameworks using Design Sci
 | AI-assisted SOC Analyst Dashboard | Planned |
 | Machine learning intrusion detection | Planned |
 | Cybersecurity capacity-building framework | Research focus |
+
+## 📘 Academic and Practical Project Topics
+
+| Topic | Tools or methodology |
+| --- | --- |
+| Machine learning intrusion detection | CIC-IDS-2017, SVM, KNN |
+| Network traffic clustering | CTU-13 dataset |
+| Secure software analysis | Semgrep |
+| Business continuity and disaster recovery | BCP and DRP |
+| Information security audit | Governance and risk assessment |
+| Cybersecurity capacity building | Design Science Research and expert validation |
+
+These are academic and practical study topics, not independently verified published software projects.
 
 ## 🤝 Open to Opportunities
 
