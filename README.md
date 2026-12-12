@@ -1,43 +1,75 @@
 # Welcome to my GitHub profile 👋
 
-**Cybersecurity | Artificial Intelligence | Research**
+**Cybersecurity | AI Enthusiast | Independent Research**
 
-## About me
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-17568C?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-286B45?style=for-the-badge)
+![Research](https://img.shields.io/badge/Research-654399?style=for-the-badge)
 
-I am interested in developing practical cybersecurity and AI solutions, with a focus on defensive security, human-centric cybersecurity and research.
+## 👨‍💻 About Me
 
-## Research interests
+My interests lie at the intersection of cybersecurity, artificial intelligence and human-centric security. I am passionate about developing practical security solutions, conducting meaningful research and contributing to cybersecurity capacity building in developing nations.
 
-- Human-centric cybersecurity and capacity building
-- AI for cybersecurity
-- Machine learning-based intrusion detection
-- Security operations and threat detection
+## 🎓 Academic and Learning Focus
+
+- Cybersecurity and information technology
 - Information security governance and risk management
+- Artificial intelligence and machine learning
+- Research methodology and secure software development
 
-## Technical skills and learning
+## 🔬 Research Interests
 
-- Python, Java and Git
-- Linux and Docker
-- Security log analysis and defensive security
-- Machine learning with scikit-learn
-- OWASP secure development principles
-- Design Science Research methodology
+- Human-Centric Cybersecurity
+- Artificial Intelligence for Cybersecurity
+- Machine Learning-Based Intrusion Detection
+- Cybersecurity Capacity Building
+- Security Operations and Threat Detection
+- Information Security Governance and Risk Management
 
-## Current focus
+## 📚 Research Focus
 
-- Building an AI-assisted SOC dashboard using synthetic security logs
-- Exploring machine learning for intrusion detection
-- Reproducing and extending cybersecurity research
-- Developing cybersecurity awareness and education resources
+**Human-Centric Cybersecurity Capacity Building**
 
-## Portfolio
+Exploring structured cybersecurity capacity-building frameworks using Design Science Research methodology and expert validation, with an emphasis on education, professional training, public awareness, governance, collaboration and technology.
 
-- [Web application security studies — OWASP Top 10](https://github.com/geesood/web-application-security-testing-owasp-top10)
+## 🛠️ Technical Skills
 
-## Collaboration interests
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
 
-Open-source learning, defensive cybersecurity, AI research and educational projects.
+## 🚀 Current Focus
+
+- Building AI-assisted security operations projects.
+- Developing machine learning models for cybersecurity.
+- Reproducing and extending academic cybersecurity research.
+- Learning defensive security in controlled, authorized environments.
+- Exploring AI solutions for developing nations.
+
+## 📂 Project Portfolio
+
+| Project | Status |
+| --- | --- |
+| [Web application security studies — OWASP Top 10](https://github.com/geesood/web-application-security-testing-owasp-top10) | Existing repository |
+| AI-assisted SOC Analyst Dashboard | Planned |
+| Machine learning intrusion detection | Planned |
+| Cybersecurity capacity-building framework | Research focus |
+
+## 🤝 Open to Opportunities
+
+- Cybersecurity learning and research opportunities.
+- Academic and open-source research collaborations.
+- Educational cybersecurity and AI projects.
+
+## 🌍 Vision
+
+To contribute to a safer digital world through cybersecurity innovation, artificial intelligence, research and education.
 
 ---
 
-*Continuous learning • Research • Innovation*
+*Continuous learning • Research • Innovation • Professional growth*
