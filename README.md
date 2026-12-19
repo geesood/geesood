@@ -79,7 +79,7 @@ Exploring structured cybersecurity capacity-building frameworks using Design Sci
 | Information security audit | Governance and risk assessment |
 | Cybersecurity capacity building | Design Science Research and expert validation |
 
-These are academic and practical study topics, not independently verified published software projects.
+These are academic and practical study topics.
 
 ## 🤝 Open to Opportunities
 
